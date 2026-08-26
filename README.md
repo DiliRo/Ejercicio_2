@@ -58,5 +58,5 @@
 ## 7. ¿Cómo determinará cuál es la siguiente posición disponible dentro del arreglo?
 - Se recorrera el arreglo por medio un ciclo for
 
-## ¿Cómo recorrerá únicamente las posiciones del arreglo que contienen calificaciones registradas?
+## 8.¿Cómo recorrerá únicamente las posiciones del arreglo que contienen calificaciones registradas?
 - Se recorrera el arreglo con una condición y esa condición sera la longitud del arreglo.
