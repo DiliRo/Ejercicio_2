@@ -20,5 +20,12 @@ public class Pelicula {
         this.nombre = nombrePelicula;
     }
 
+    public void setCalificacion (int calificacion){
+        this.calificacion = calificacion;
+    }
+
+    public int getCalificacion (){
+        return calificacion;
+    }
 
 }
