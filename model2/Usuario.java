@@ -1,12 +1,15 @@
+package model2;
+import java.util.ArrayList;
+
 public class Usuario {
     private String nombre;
     private String nombreUsuario;
     private int edad;
-    private Pelicula[] pelicula;
+    private ArrayList<Pelicula> pelicula;
 
     
     public Usuario(){
-
+        pelicula = new ArrayList<>();
     }
 
     public Usuario(String nombre, String nombreUsuario, int edad){
@@ -39,11 +42,11 @@ public class Usuario {
         this.edad = edad;
     }
 
-    public Pelicula[] getPelicula() {
+    public ArrayList<Pelicula> getPelicula() {
         return pelicula;
     }
 
-    public void setPelicula(Pelicula[] pelicula) {
+    public void setPelicula(ArrayList<Pelicula> pelicula) {
         this.pelicula = pelicula;
     }
 

@@ -1,3 +1,5 @@
+package model2;
+
 public class Pelicula {
     private String nombre;
     private int calificacion;
@@ -28,4 +30,8 @@ public class Pelicula {
         return calificacion;
     }
 
+    @Override
+    public String toString(){
+        return "Pelicula: " + nombre + ", Calificacion: " + calificacion;
+    }
 }
