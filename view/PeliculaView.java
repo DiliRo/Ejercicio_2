@@ -64,6 +64,18 @@ public class PeliculaView {
         controller.editarCalificacion(id, calificacion);
     }
 
+    public void calificacionAlta(){
+        controller.calificacionAlta();
+    }
+
+    public void calificacionBaja(){
+        controller.calificacionBaja();
+    }
+
+    public void peliculasCalificadas(){
+        controller.peliculasCalificadas();
+    }
+
 
     public void calificacionPromedioUsuario(){
         controller.calificacionPromedio();
@@ -102,9 +114,16 @@ public class PeliculaView {
                 case 5 :
                     calificacionPromedioUsuario();
                     break;
-                case 9:
-                    System.out.println("Algun día encontraras el one piece");
+                case 6:
+                    calificacionAlta();
                     break;
+                case 7:
+                    calificacionBaja();
+                    break;
+                case 8:
+                    peliculasCalificadas();
+                    break;    
+
                 default:
                     System.err.println("Opción no valida");
             }

@@ -77,4 +77,53 @@ public class PeliculaController {
             } 
              System.out.println("Hola " +  usuario.getNombreUsuario() + "haz calificacado un total de: " + peliculas.size() + " peliculas, tiene una calificación promedio de: "+ calificacionPro);
         }
+    
+    public void calificacionAlta(){
+        ArrayList<Pelicula> peliculasTotales = usuario.getPelicula();
+        if (peliculasTotales.isEmpty()){
+            System.out.println("No ha agregado ninguna película");
+        } else {
+            int calificacionAlta = peliculasTotales.get(0).getCalificacion();
+            int posicion = 0;
+            for(int i=1; i<peliculasTotales.size(); i++){
+                if(peliculasTotales.get(i).getCalificacion() > calificacionAlta){
+                    calificacionAlta = peliculasTotales.get(i).getCalificacion();
+                    posicion = 1;
+                }
+            }
+            
+            System.out.println("Calificación más Alta: "+ calificacionAlta + "   Pelicula: " + peliculasTotales.get(posicion).toString());
+
+        }
+
+
+    }
+
+    public void calificacionBaja(){
+        ArrayList<Pelicula> peliculasTotales = usuario.getPelicula();
+        if (peliculasTotales.isEmpty()){
+            System.out.println("No ha agregado ninguna película");
+        } else {
+            int calificacionBaja = peliculasTotales.get(0).getCalificacion();
+            int posicion = 0;
+            for(int i=1; i<peliculasTotales.size(); i++){
+                if(peliculasTotales.get(i).getCalificacion() < calificacionBaja){
+                    calificacionBaja = peliculasTotales.get(i).getCalificacion();
+                    posicion = 1;
+                }
+            }
+            
+            System.out.println("Calificación más Baja: "+ calificacionBaja + "   Pelicula: " + peliculasTotales.get(posicion).toString());
+
+        }
+
+
+    }
+
+    public void peliculasCalificadas(){
+        ArrayList<Pelicula> peliculasTotales = usuario.getPelicula();
+        int calificadas = peliculasTotales.size();
+        int disponibles = 10 - calificadas;
+        System.out.println("Calificadas: " + calificadas + "Espacios disponibles para calificar (10 permitidos): " + disponibles);
+    }
 }
